@@ -64,4 +64,14 @@ public class Address {
             this.postalCode = postalCode.toUpperCase();
         }
     }
+
+    /**
+     * Verifies if Postal Code is valid and if so, updates Postal Code
+     * @param postalCode postalCode given
+     */
+    public void setPostalCode(String postalCode) {
+        if (isPostalCodeValid(postalCode)) {
+            this.postalCode = postalCode.toUpperCase();
+        }
+    }
 }
