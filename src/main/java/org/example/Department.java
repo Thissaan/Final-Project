@@ -32,4 +32,16 @@ public class Department {
         }
         return true;
     }
+
+    /**
+     * Creates a department name and generates an id if valid or else everything is null
+     * @param departmentName The name of the department
+     */
+    public Department(String departmentName) {
+        if (isDepartmentNameValid(departmentName)) {
+            this.departmentId = String.format("D%02d", nextId);
+            this.departmentName = Util.toTitleCase(departmentName.strip());
+            nextId++;
+        }
+    }
 }
