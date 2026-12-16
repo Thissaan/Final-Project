@@ -30,4 +30,25 @@ public class Course {
 
         return true;
     }
+
+    /**
+     * Drops student from the course and removes their scores.
+     * @param student The student to be dropped
+     * @return true if student is dropped and false if student is not registered
+     */
+    public boolean dropStudent(Student student) {
+        int idx = registeredStudents.indexOf(student);
+        if (idx < 0) {
+            return false;
+        }
+
+        registeredStudents.remove(idx);
+        for (Assignment assignment : assignments) {
+            assignment.getScores().remove(idx);
+        }
+        finalScores.remove(idx);
+
+        return true;
+    }
+
 }
