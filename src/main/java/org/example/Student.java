@@ -30,4 +30,19 @@ public class Student {
 
         return true;
     }
+
+    /**
+     * Drops the course from the student's course list and removes student from the course
+     * @param course The course to be dropped
+     * @return true if course is dropped and false if course isn't registered
+     */
+    public boolean dropCourse(Course course) {
+        if (!registeredCourses.contains(course)) {
+            return false;
+        }
+        registeredCourses.remove(course);
+        course.dropStudent(this);
+
+        return true;
+    }
 }
