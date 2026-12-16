@@ -10,4 +10,5 @@ public class Course {
     private List<Assignment> assignments;
     private List<Student> registeredStudents;
     private static int nextId = 1;
+    private List<Integer> finalScores;
 }
