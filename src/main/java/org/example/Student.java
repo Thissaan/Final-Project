@@ -45,4 +45,20 @@ public class Student {
 
         return true;
     }
+
+    /**
+     * Creates a student and generates an id for the student
+     * @param studentName The name of the student
+     * @param gender The gender of the student
+     * @param address The address of the student
+     * @param department The department of the student
+     */
+    public Student(String studentName, Gender gender, Address address, Department department) {
+        this.studentId = String.format("S%06d", nextId++);
+        this.studentName = Util.toTitleCase(studentName);
+        this.gender = gender;
+        this.address = address;
+        this.department = department;
+        this.registeredCourses = new ArrayList<>();
+    }
 }
