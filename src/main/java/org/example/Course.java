@@ -1,5 +1,7 @@
 package org.example;
 
+import java.util.List;
+
 public class Course {
     private String courseId;
     private String courseName;
