@@ -70,4 +70,16 @@ public class Student {
         this.department = department;
         this.registeredCourses = new ArrayList<>();
     }
+
+    /**
+     * Converts a student to a simple string
+     * @return the studentId, studentName and departmentName in a simple string format
+     */
+    public String toSimplifiedString() {
+        return "Student{" +
+                "studentId = " + studentId + '\'' +
+                ", studentName = " + studentName + '\'' +
+                ", departmentName = " + department + '\'' +
+                '}';
+    }
 }
