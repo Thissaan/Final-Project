@@ -14,4 +14,20 @@ public class Student {
     public enum Gender {
         MALE, FEMALE
     }
+
+    /**
+     * Registers a course to a Student's course list and adds student to the course
+     * @param course the course to register
+     * @return true if it is registered and false if null or already registered
+     */
+    public boolean registerCourse(Course course) {
+        if (course == null || registeredCourses.contains(course)) {
+            return false;
+        }
+
+        registeredCourses.add(course);
+        course.registerStudent(this);
+
+        return true;
+    }
 }
