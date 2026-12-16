@@ -5,6 +5,9 @@ import org.example.util.Util;
 import java.util.ArrayList;
 import java.util.List;
 
+@EqualsAndHashCode
+@Getter
+@Setter
 public class Student {
     private String studentId;
     private String studentName;
