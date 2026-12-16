@@ -46,4 +46,22 @@ public class Address {
 
         return true;
     }
+
+    /**
+     * Creates an address
+     * @param streetNo The street number given
+     * @param street The street name given
+     * @param city The city name given
+     * @param province The province name given
+     * @param postalCode The postal Code given
+     */
+    public Address(int streetNo, String street, String city, Province province, String postalCode) {
+        if (isPostalCodeValid(postalCode)) {
+            this.streetNo = streetNo;
+            this.street = street;
+            this.city = city;
+            this.province = province;
+            this.postalCode = postalCode.toUpperCase();
+        }
+    }
 }
