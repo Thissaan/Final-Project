@@ -82,4 +82,30 @@ public class Student {
                 ", departmentName = " + department + '\'' +
                 '}';
     }
+
+    /**
+     * Converts the student to a string with id, name, gender, address, department and registered courses
+     * @return The student as a string
+     */
+    @Override
+    public String toString() {
+        String stringCourses = "";
+
+        for (int i = 0; i < registeredCourses.size(); i++) {
+            Course course = registeredCourses.get(i);
+            stringCourses += (i == 0 ? "" : ", ") + "{courseId = " + course.getCourseId() + '\'' +
+                    ", courseName = " + course.getCourseName() + '\'' +
+                    ", departmentName= " + course.getDepartment().getDepartmentName() + "}";
+        }
+
+        return "Student{" +
+                "studentId = " + studentId + '\'' +
+                ", studentName = " + studentName + '\'' +
+                ", gender = " + gender + '\'' +
+                ", address = " + address + '\'' +
+                ", department = " + department + '\'' +
+                ", registeredCourses[ = " + stringCourses + "]" +
+                '}';
+
+    }
 }
