@@ -7,6 +7,7 @@ import lombok.Setter;
 @EqualsAndHashCode
 @Getter
 @Setter
+@ToString
 public class Address {
     private int streetNo;
     private String street;
