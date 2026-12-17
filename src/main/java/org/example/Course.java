@@ -20,6 +20,25 @@ public class Course {
     private List<Integer> finalScores;
 
     /**
+     * Create a course with a generated id. If department is invalid, everything is null
+     * @param courseName the title of the course
+     * @param credits the credits of the course
+     * @param department the department that the course belongs in
+     */
+    public Course(String courseName, double credits, Department department) {
+        this.assignments = new ArrayList<>();
+        this.registeredStudents = new ArrayList<>();
+        this.finalScores = new ArrayList<>();
+
+        if (department != null && department.getDepartmentId() != null && courseName != null) {
+            this.courseId = String.format("C-%s-%02d", department.getDepartmentId(), nextId++);
+            this.courseName = Util.toTitleCase(courseName);
+            this.credits = credits;
+            this.department =department;
+        }
+    }
+
+    /**
      * Adds the student to the course with null score for assignments and final score
      * @param student The student to be added
      * @return true if the student was added and false if student is null or already registered
