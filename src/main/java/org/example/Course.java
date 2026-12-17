@@ -19,8 +19,8 @@ public class Course {
     private static int nextId = 1;
     private List<Integer> finalScores;
 
-    private static final double totalWeight = 100;
-    private static final double epsilon = 0.00001;
+    private static final double TOTAL_WEIGHT = 100;
+    private static final double EPSILON = 0.00001;
 
     /**
      * Create a course with a generated id. If department is invalid, everything is null
