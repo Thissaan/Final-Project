@@ -29,4 +29,16 @@ public class Assignment {
         return count == 0 ? 0 : sum / count;
     }
 
+    /**
+     * Converts Assignment into a string
+     * @return Assignment as a string
+     */
+    @Override
+    public String toString() {
+        return "Assignment{" +
+                "assignmentId = " + assignmentId + '\'' +
+                ", assignmentName = " + assignmentName + '\'' +
+                ", weight = " + weight +
+                '}';
+    }
 }
