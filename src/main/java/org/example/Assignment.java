@@ -11,6 +11,7 @@ public class Assignment {
     private double weight;
     @Getter private List<Integer> scores;
     private static int nextId = 1;
+    Random random = new Random();
 
     /**
      * Create an Assignment
