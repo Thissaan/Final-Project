@@ -45,6 +45,18 @@ public class Assignment {
     }
 
     /**
+     * Generates random scores for each student in the assignment
+     */
+    public void generateRandomScore() {
+        for (int i = 0; i < scores.size(); i++) {
+            scores.set(i, randomScore(random));
+        }
+    }
+
+    
+
+
+    /**
      * Converts Assignment into a string
      * @return Assignment as a string
      */
