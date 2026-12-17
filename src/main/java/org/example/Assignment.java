@@ -13,6 +13,18 @@ public class Assignment {
     private static int nextId = 1;
 
     /**
+     * Create an Assignment
+     * @param assignmentName The name of the assignment
+     * @param weight the weight of the assignment
+     */
+    public Assignment(String assignmentName, double weight) {
+        this.assignmentId = String.format("A%02d", nextId++);
+        this.assignmentName = assignmentName;
+        this.weight = weight;
+        this.scores = new ArrayList<>();
+    }
+
+    /**
      * Calculates average score of an Assignment
      * @return the average score
      */
