@@ -11,4 +11,12 @@ public class AddressTest {
         boolean result = Address.isPostalCodeValid(postalCode);
         Assertions.assertEquals(expected, result);
     }
+
+    @Test
+    void isPostalCodeValid_WrongLength() {
+        String postalCode = "A1A1A";
+        boolean expected = false;
+        boolean result = Address.isPostalCodeValid(postalCode);
+        Assertions.assertEquals(expected, result);
+    }
 }
