@@ -79,7 +79,7 @@ public class Student {
         return "Student{" +
                 "studentId = " + studentId + '\'' +
                 ", studentName = " + studentName + '\'' +
-                ", departmentName = " + department + '\'' +
+                ", departmentName = " + department.getDepartmentName() + '\'' +
                 '}';
     }
 
