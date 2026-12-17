@@ -24,4 +24,18 @@ public class CourseTest {
         Assertions.assertEquals(expected, result);
 
     }
+
+    @Test
+    void isAssignmentWeightValidSumsTo100() {
+
+        Course course = new Course("Computer Science", 3, newDepartment());
+        course.addAssignment("A1", 40);
+        course.addAssignment("A2", 60);
+
+        boolean expected = true;
+        boolean result = course.isAssignmentWeightValid();
+
+        Assertions.assertEquals(expected, result);
+
+    }
 }
