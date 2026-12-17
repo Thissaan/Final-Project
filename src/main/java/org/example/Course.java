@@ -149,4 +149,33 @@ public class Course {
         }
     }
 
+    /**
+     * build a table with the scores of the course, the assignment averages and the final scores
+     * @return the table as a string
+     */
+    public String scoreTable() {
+        String table = "Course: " + courseName + "(" + courseId + ")\n";
+
+        table += String.format("%26s", "");
+        for (Assignment assignment : assignments) {
+            table += String.format("%15s", assignment.getAssignmentName());
+        }
+        table += String.format("15s\n", "Final Score");
+
+        for (int i = 0; i < registeredStudents.size(); i++) {
+            table += String.format("        %-18s", registeredStudents.get(i).getStudentName());
+            for (Assignment assignment : assignments) {
+                table += String.format("%15s", assignment.getScores().get(i));
+            }
+            table += String.format("%15s\n", finalScores.get(i));
+        }
+        table += String.format("        %-18s", "Average");
+        for (Assignment assignment : assignments) {
+            table += String.format("%15.0f", assignment.calcAssignmentAvg());
+        }
+        table += "\n";
+
+        return table;
+    }
+
 }
