@@ -19,4 +19,12 @@ public class AddressTest {
         boolean result = Address.isPostalCodeValid(postalCode);
         Assertions.assertEquals(expected, result);
     }
+
+    @Test
+    void isPostalCodeValid_DigitsAndLettersSwapped() {
+        String postalCode = "1A1A1A";
+        boolean expected = false;
+        boolean result = Address.isPostalCodeValid(postalCode);
+        Assertions.assertEquals(expected, result);
+    }
 }
