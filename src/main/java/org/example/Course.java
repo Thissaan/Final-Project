@@ -134,4 +134,19 @@ public class Course {
         return true;
     }
 
+    /**
+     * Generates for each student a random score for each assignment and
+     * Calculates the final score for each student
+     */
+    public void generateScores() {
+        for (Assignment assignment : assignments) {
+            assignment.generateRandomScore();
+        }
+
+        int[] averages = calcStudentsAverage();
+        for (int i = 0; i < averages.length; i++) {
+            finalScores.set(i, averages[i]);
+        }
+    }
+
 }
