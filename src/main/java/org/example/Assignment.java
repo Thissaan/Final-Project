@@ -53,7 +53,14 @@ public class Assignment {
         }
     }
 
-    
+    /**
+     * Generates a random score between the range [1, 10]
+     * @param random
+     * @return random score
+     */
+    public static int randomScore(Random random) {
+        return randomScoreCase(random.nextInt(0, 11), random);
+    }
 
 
     /**
