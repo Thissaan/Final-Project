@@ -62,6 +62,22 @@ public class Assignment {
         return randomScoreCase(random.nextInt(0, 11), random);
     }
 
+    /**
+     * Generates random score in the range of the number generated [0, 10]
+     * @param number the random number from [0, 10]
+     * @param random the random generator
+     * @return a score in the range of the given number
+     */
+    public static int randomScoreCase(int number,Random random) {
+        return switch (number) {
+            case 0 -> random.nextInt(0, 60);
+            case 1, 2 -> random.nextInt(60, 70);
+            case 3, 4 -> random.nextInt(70, 80);
+            case 5, 6, 7, 8 -> random.nextInt(80, 90);
+            case 9, 10 -> random.nextInt(90, 101);
+            default -> throw new IllegalStateException("Unexpected value: " + number);
+        };
+    }
 
     /**
      * Converts Assignment into a string
