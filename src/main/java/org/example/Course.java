@@ -185,4 +185,17 @@ public class Course {
         System.out.print(scoreTable());
     }
 
+    /**
+     * Converts a course to a simplified string
+     * @return a string
+     */
+    public String toSimplifiedString() {
+        return "Course{" +
+                "courseId = " + courseId + '\'' +
+                ", courseName = " + courseName + '\'' +
+                ", credits = " + credits + '\'' +
+                ", departmentName = " + department.getDepartmentName() + '\'' +
+                '}';
+    }
+
 }
