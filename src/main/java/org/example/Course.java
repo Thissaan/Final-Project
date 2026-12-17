@@ -198,4 +198,24 @@ public class Course {
                 '}';
     }
 
+    /**
+     * Converts Course into a string
+     * @return Course as a string
+     */
+    @Override
+    public String toString() {
+        String studentsString = "";
+        for (int i = 0; i < registeredStudents.size(); i++) {
+            studentsString += (i == 0 ? "" : ", ") + registeredStudents.get(i).toSimplifiedString();
+        }
+
+        return "Course{" +
+               "courseId = " + courseId + '\'' +
+               ", courseName = " + courseId + '\'' +
+               ", credits = " + credits + '\'' +
+               ", departmentName = " + department.getDepartmentName() + '\'' +
+               ", assignments = " + assignments + '\'' +
+               ", registeredStudents = [" + studentsString + "]" +
+                "}\nAssignment weights valid: " + isAssignmentWeightValid();
+    }
 }
