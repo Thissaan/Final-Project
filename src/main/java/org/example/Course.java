@@ -178,4 +178,11 @@ public class Course {
         return table;
     }
 
+    /**
+     * Prints the scores of the course as a table
+     */
+    public void displayScores() {
+        System.out.print(scoreTable());
+    }
+
 }
