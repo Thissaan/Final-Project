@@ -1,5 +1,21 @@
 
 public class StudentTest {
 
+    private Department newDepartment() {
+        return new Department("Computer Science");
+    }
 
+    private Student newStudent(Department department) {
+        Address address = new Address(67, "Decarie", "Montreal", Address.Province.QC, "H1H1H1");
+        return new Student("thissaan sellathurai", Student.Gender.MALE, address, department);
+
+    }
+
+    @Test
+    void constructorNameIsTitleCase() {
+        Student student = newStudent(newDepartment());
+        String expected = "Thissaan Sellathurai";
+        String result = student.getStudentName();
+        Assertions.assertEquals(expected, result);
+    }
 }
