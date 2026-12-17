@@ -42,6 +42,20 @@ public class Course {
     }
 
     /**
+     * Checks if the sum of the weights of all assignments adds to 100%
+     * @return true if the sum is 100%, else false
+     */
+    public boolean isAssignmentWeightValid() {
+        double sum = 0;
+
+        for (Assignment assignment : assignments) {
+            sum += assignment.getWeight();
+        }
+
+        return Math.abs(sum - TOTAL_WEIGHT) < EPSILON;
+    }
+
+    /**
      * Adds the student to the course with null score for assignments and final score
      * @param student The student to be added
      * @return true if the student was added and false if student is null or already registered
