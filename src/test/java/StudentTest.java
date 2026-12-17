@@ -23,4 +23,12 @@ public class StudentTest {
         String result = student.getStudentName();
         Assertions.assertEquals(expected, result);
     }
+
+    @Test
+    void constructorHasGeneratedId() {
+        Student student = newStudent(newDepartment());
+        boolean expected = true;
+        boolean result = student.getStudentId().matches("S\\d{6}");
+        Assertions.assertEquals(expected, result);
+    }
 }
