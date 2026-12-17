@@ -55,7 +55,7 @@ public class Assignment {
 
     /**
      * Generates a random score between the range [1, 10]
-     * @param random
+     * @param random generator
      * @return random score
      */
     public static int randomScore(Random random) {
