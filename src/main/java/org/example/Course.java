@@ -211,7 +211,7 @@ public class Course {
 
         return "Course{" +
                "courseId = " + courseId + '\'' +
-               ", courseName = " + courseId + '\'' +
+               ", courseName = " + courseName + '\'' +
                ", credits = " + credits + '\'' +
                ", departmentName = " + department.getDepartmentName() + '\'' +
                ", assignments = " + assignments + '\'' +
