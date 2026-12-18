@@ -160,7 +160,7 @@ public class Course {
         for (Assignment assignment : assignments) {
             table += String.format("%15s", assignment.getAssignmentName());
         }
-        table += String.format("15s\n", "Final Score");
+        table += String.format("%15s\n", "Final Score");
 
         for (int i = 0; i < registeredStudents.size(); i++) {
             table += String.format("        %-18s", registeredStudents.get(i).getStudentName());
